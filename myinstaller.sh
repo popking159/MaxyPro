@@ -11,7 +11,7 @@ PACKAGE_NAME="enigma2-plugin-skins-maxypro"
 SKIN_DIR="/usr/share/enigma2/MaxyPro"
 PLUGIN_DIR="/usr/lib/enigma2/python/Plugins/Extensions/MaxyProSettings"
 UPDATE_JSON_URL="https://raw.githubusercontent.com/popking159/MaxyPro/main/update.json"
-DEFAULT_IPK_URL="https://raw.githubusercontent.com/popking159/MaxyPro/main/enigma2-plugin-skins-maxypro_1.4_all.ipk"
+DEFAULT_IPK_URL="https://raw.githubusercontent.com/popking159/MaxyPro/main/enigma2-plugin-skins-maxypro_1.4.1_all.ipk"
 
 TMP_DIR="/var/volatile/tmp"
 [ -d "$TMP_DIR" ] || TMP_DIR="/tmp"
