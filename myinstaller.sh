@@ -1,6 +1,6 @@
 #!/bin/sh
 # ==============================================================================
-# MaxyPro v1.3 Universal Skin Installer for Enigma2
+# MaxyPro v1.4 Universal Skin Installer for Enigma2
 # OpenATV / EGAMI / PurE2 / OpenSPA / OpenBH / OpenViX / OpenPLi (FHD & WQHD)
 #
 # Quick Install:
@@ -11,7 +11,7 @@ PACKAGE_NAME="enigma2-plugin-skins-maxypro"
 SKIN_DIR="/usr/share/enigma2/MaxyPro"
 PLUGIN_DIR="/usr/lib/enigma2/python/Plugins/Extensions/MaxyProSettings"
 UPDATE_JSON_URL="https://raw.githubusercontent.com/popking159/MaxyPro/main/update.json"
-DEFAULT_IPK_URL="https://raw.githubusercontent.com/popking159/MaxyPro/main/enigma2-plugin-skins-maxypro_1.3.ipk"
+DEFAULT_IPK_URL="https://raw.githubusercontent.com/popking159/MaxyPro/main/enigma2-plugin-skins-maxypro_1.4_all.ipk"
 
 TMP_DIR="/var/volatile/tmp"
 [ -d "$TMP_DIR" ] || TMP_DIR="/tmp"
@@ -26,7 +26,7 @@ NC='\033[0m'
 
 echo ""
 echo "========================================================================"
-echo -e "${BLUE}                 MaxyPro v1.3 Universal Online Installer                ${NC}"
+echo -e "${BLUE}                 MaxyPro v1.4 Universal Online Installer                ${NC}"
 echo "========================================================================"
 echo ""
 
@@ -51,7 +51,7 @@ else
 fi
 
 # 2. Fetch update.json to resolve version & dynamic IPK URL (fallback to DEFAULT_IPK_URL)
-REMOTE_VERSION="1.3"
+REMOTE_VERSION="1.4"
 IPK_URL="$DEFAULT_IPK_URL"
 rm -f "$TMP_JSON"
 if [ "$DOWNLOADER" = "curl" ]; then
@@ -76,12 +76,12 @@ if [ -s "$TMP_JSON" ]; then
 
     if [ -n "$PARSED_VER" ]; then
         REMOTE_VERSION="$PARSED_VER"
-        IPK_URL="https://raw.githubusercontent.com/popking159/MaxyPro/main/${PACKAGE_NAME}_${REMOTE_VERSION}.ipk"
+        IPK_URL="https://raw.githubusercontent.com/popking159/MaxyPro/main/${PACKAGE_NAME}_${REMOTE_VERSION}_all.ipk"
     fi
     if [ -n "$PARSED_URL" ]; then
         NORM_URL=$(echo "$PARSED_URL" | sed 's|https://github.com/|https://raw.githubusercontent.com/|g; s|/blob/|/|g')
         case "$NORM_URL" in
-            *"_${REMOTE_VERSION}"*)
+            *"_${REMOTE_VERSION}_"*|*"_${REMOTE_VERSION}".ipk)
                 IPK_URL="$NORM_URL"
                 ;;
             *)
