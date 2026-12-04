@@ -1,6 +1,6 @@
 {
   "version": "1.4",
-  "ipk_url": "https://raw.githubusercontent.com/popking159/MaxyPro/main/enigma2-plugin-skins-maxypro_1.3.ipk",
+  "ipk_url": "https://raw.githubusercontent.com/popking159/MaxyPro/main/enigma2-plugin-skins-maxypro_1.4_all.ipk",
   "script_url": "https://raw.githubusercontent.com/popking159/MaxyPro/main/myinstaller.sh",
-  "changelog": "- MaxyPro v1.3 multi-image release supporting OpenATV, EGAMI, PurE2, OpenSPA, OpenPLi, OpenBH, and OpenViX\n- Added Full HD (1920x1080) and WQHD (2560x1440) on-the-fly skin compilation and asset scaling\n- Added GitHub online update checker and one-click installer via Yellow button\n- Updated FlashManager, FlashImage, PinInput, TimeshiftState, MultiBootSelector, and HistoryZapSelector screens"
+  "changelog": "- MaxyPro v1.4 multi-image release supporting OpenATV, EGAMI, PurE2, OpenSPA, OpenPLi, OpenBH, and OpenViX\n- Added Full HD (1920x1080) and WQHD (2560x1440) on-the-fly skin compilation and asset scaling\n- Added GitHub online update checker and one-click installer via Yellow button\n- Added FlashImage, updated FlashManager, PinInput, TimeshiftState, MultiBootSelector, and HistoryZapSelector screens"
 }
